@@ -44,7 +44,7 @@ ollama run deepseek-r1
 ### 3. 启动 Web 服务
 
 ```bash
-cd 2_Ollama
+cd ollama-web-chat
 pip install -r requirements.txt
 python main.py
 ```
